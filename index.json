@@ -52,7 +52,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/49327440726",
       "updatedAt": "2026-12-14T16:20:18.000Z",
       "commentId": 7705492364,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 10135872
     },
     {
       "id": "pr-764-167584220500-04ec67f0ce23",
@@ -73,7 +74,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/49327266251",
       "updatedAt": "2026-12-14T15:55:50.285Z",
       "commentId": 7704911709,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 282599085,
+      "failureKind": "checker-limit"
     },
     {
       "id": "pr-743-6c1f48c1cedd-812dd96f0af4",
@@ -94,7 +97,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/49282978892",
       "updatedAt": "2026-12-14T12:38:07.517Z",
       "commentId": 7699053632,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 280396744,
+      "failureKind": "checker-limit"
     },
     {
       "id": "pr-745-6ebd10b46b02-f9c2a2ba2ad5",
@@ -115,7 +120,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/49281586203",
       "updatedAt": "2026-12-14T12:18:47.489Z",
       "commentId": 7698302278,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 146790949,
+      "failureKind": "state"
     },
     {
       "id": "pr-744-e1e8dfeef328-ece738c5aa9a",
@@ -136,7 +143,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/49281568346",
       "updatedAt": "2026-12-14T12:17:13.483Z",
       "commentId": 7698258456,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 146790949,
+      "failureKind": "state"
     },
     {
       "id": "pr-747-066b60cb009b-3df427575f42",
@@ -157,7 +166,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/49280994804",
       "updatedAt": "2026-12-14T12:15:32.852Z",
       "commentId": 7698365571,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 146790949,
+      "failureKind": "proof-invalid"
     },
     {
       "id": "pr-742-75f24d46fbaa-512a4d0c93cb",
@@ -181,7 +192,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/49280994804",
       "updatedAt": "2026-12-14T12:10:24.373Z",
       "commentId": 7698093388,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 146790949,
+      "failureKind": "state"
     },
     {
       "id": "pr-741-e694fa5a2984-59a64c5e7785",
@@ -202,7 +215,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/49280806627",
       "updatedAt": "2026-12-14T12:01:48.162Z",
       "commentId": 7697980268,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 283518542,
+      "failureKind": "checker-limit"
     },
     {
       "id": "pr-666-f65246366e26-4167765a2f9e",
@@ -242,7 +257,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/49252857035",
       "updatedAt": "2026-12-14T09:27:10.720Z",
       "commentId": 7678168778,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 29574131,
+      "failureKind": "jury-rejection"
     },
     {
       "id": "pr-676-d326247452bd-4bef38e707d2",
@@ -282,7 +299,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/49178600907",
       "updatedAt": "2026-12-13T23:33:28.301Z",
       "commentId": 7682539897,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 142175958,
+      "failureKind": "jury-rejection"
     },
     {
       "id": "pr-673-4333da315983-42a6ad18c887",
@@ -336,7 +355,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/49175528421",
       "updatedAt": "2026-12-13T23:05:59.702Z",
       "commentId": 7682095388,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 3635673
     },
     {
       "id": "pr-651-737eb2135360-3cde23e9744d",
@@ -357,7 +377,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/49130101241",
       "updatedAt": "2026-12-13T16:53:23.338Z",
       "commentId": 7676270112,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 280157522,
+      "failureKind": "proof-invalid"
     },
     {
       "id": "pr-652-87716a6de929-6bd6a4f24ec1",
@@ -411,7 +433,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/49130101241",
       "updatedAt": "2026-12-13T16:37:39.323Z",
       "commentId": 7675911016,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 3635673
     },
     {
       "id": "pr-651-301dfc7df002-7443f3c17855",
@@ -432,7 +455,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/49130101241",
       "updatedAt": "2026-12-13T16:29:52.896Z",
       "commentId": 7675912328,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 280157522,
+      "failureKind": "proof-invalid"
     },
     {
       "id": "pr-643-d8b491bad02e-ded2e62f965d",
@@ -453,7 +478,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/49130101241",
       "updatedAt": "2026-12-13T16:14:06.294Z",
       "commentId": 7675694675,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 280157522,
+      "failureKind": "proof-invalid"
     },
     {
       "id": "pr-642-8a9d6dbbcc21-00530a37fea2",
@@ -493,7 +520,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/49130101241",
       "updatedAt": "2026-12-13T16:11:34.200Z",
       "commentId": 7675466478,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 198147056,
+      "failureKind": "jury-rejection"
     },
     {
       "id": "pr-644-2b1b5a57aa45-33e03d02e883",
@@ -533,7 +562,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/49130101241",
       "updatedAt": "2026-12-13T15:57:58.335Z",
       "commentId": 7675342885,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 129900770,
+      "failureKind": "jury-rejection"
     },
     {
       "id": "pr-615-5828aadb69eb-976b251de325",
@@ -587,7 +618,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/49109686617",
       "updatedAt": "2026-12-13T12:41:10.587Z",
       "commentId": 7672211430,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 41830259
     },
     {
       "id": "pr-607-002713c37122-7bdd1ef7730e",
@@ -627,7 +659,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/49103143168",
       "updatedAt": "2026-12-13T11:47:07.742Z",
       "commentId": 7671481754,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 193961462,
+      "failureKind": "jury-rejection"
     },
     {
       "id": "pr-610-9c5a9555d57f-b893eace4fb5",
@@ -648,7 +682,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/49102858507",
       "updatedAt": "2026-12-13T11:19:45.370Z",
       "commentId": 7671192239,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 131769546,
+      "failureKind": "checker-limit"
     },
     {
       "id": "pr-598-ef15080b6332-86c3850fefbb",
@@ -669,7 +705,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/49102773081",
       "updatedAt": "2026-12-13T11:18:45.411Z",
       "commentId": 7669875106,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 94303396,
+      "failureKind": "state"
     },
     {
       "id": "pr-603-9bcbd71ab6f9-48bb280170c9",
@@ -709,7 +747,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/49096254097",
       "updatedAt": "2026-12-13T10:14:57.939Z",
       "commentId": 7670246345,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 35654513,
+      "failureKind": "jury-rejection"
     },
     {
       "id": "pr-410-4bc3b7bd5cdd-ddefef9923dd",
@@ -749,7 +789,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/49088116139",
       "updatedAt": "2026-12-13T08:48:03.373Z",
       "commentId": 7669085416,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 176350170,
+      "failureKind": "jury-rejection"
     },
     {
       "id": "pr-362-bb67731b5fa2-648265d9db16",
@@ -789,7 +831,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/49076955884",
       "updatedAt": "2026-12-13T06:39:59.141Z",
       "commentId": 7667472464,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 16746691,
+      "failureKind": "jury-rejection"
     },
     {
       "id": "pr-557-8a9b76d07557-d31a947d9271",
@@ -829,7 +873,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/49061266873",
       "updatedAt": "2026-12-13T03:33:37.501Z",
       "commentId": 7665093153,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 95527286,
+      "failureKind": "jury-rejection"
     },
     {
       "id": "pr-544-9910379df1b1-093313f714c3",
@@ -877,7 +923,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/49026597660",
       "updatedAt": "2026-12-12T21:26:36.567Z",
       "commentId": 7660066772,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 86671463
     },
     {
       "id": "pr-524-1024bb853dee-32566020d888",
@@ -931,7 +978,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/49026597660",
       "updatedAt": "2026-12-12T21:22:43.888Z",
       "commentId": 7659898918,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 3635673
     },
     {
       "id": "pr-526-5c338a2c5031-148b78b19460",
@@ -971,7 +1019,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/49008987365",
       "updatedAt": "2026-12-12T18:28:21.199Z",
       "commentId": 7657260408,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 86671463,
+      "failureKind": "jury-rejection"
     },
     {
       "id": "pr-521-3a123c77f1cf-e152f96d1e51",
@@ -992,7 +1042,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/49000710718",
       "updatedAt": "2026-12-12T17:03:14.526Z",
       "commentId": 7656008880,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 117592082,
+      "failureKind": "proof-invalid"
     },
     {
       "id": "pr-515-36e618dba248-5374f2a26134",
@@ -1046,7 +1098,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/49000062473",
       "updatedAt": "2026-12-12T17:01:47.035Z",
       "commentId": 7654298751,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 348353396
     },
     {
       "id": "pr-503-c62a9441eb1e-84f60d105ea6",
@@ -1086,7 +1139,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48997017680",
       "updatedAt": "2026-12-12T16:32:00.618Z",
       "commentId": 7655457397,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 78906000,
+      "failureKind": "jury-rejection"
     },
     {
       "id": "pr-514-6dd652581d4e-377ab7666c44",
@@ -1126,7 +1181,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48989313332",
       "updatedAt": "2026-12-12T15:20:17.507Z",
       "commentId": 7653883880,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 86935333,
+      "failureKind": "jury-rejection"
     },
     {
       "id": "pr-508-a0ecd180d8ff-f4027ac2a023",
@@ -1174,7 +1231,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48988495782",
       "updatedAt": "2026-12-12T15:08:29.259Z",
       "commentId": 7653716352,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 136454486
     },
     {
       "id": "pr-492-dd5a2e01b705-e7753f9f4cff",
@@ -1195,7 +1253,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48984950606",
       "updatedAt": "2026-12-12T14:26:25.835Z",
       "commentId": 7653186313,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 86566513,
+      "failureKind": "checker-limit"
     },
     {
       "id": "pr-492-5f53c6d29f2e-f45101b9497a",
@@ -1216,7 +1276,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48984443893",
       "updatedAt": "2026-12-12T14:20:10.230Z",
       "commentId": 7653111252,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 86566513,
+      "failureKind": "checker-limit"
     },
     {
       "id": "pr-492-2e9fec730181-07b8e3f87d8d",
@@ -1237,7 +1299,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48983828943",
       "updatedAt": "2026-12-12T14:13:59.860Z",
       "commentId": 7653019002,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 86566513,
+      "failureKind": "checker-limit"
     },
     {
       "id": "pr-482-b641db280783-36d0f0c591f0",
@@ -1277,7 +1341,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48974032318",
       "updatedAt": "2026-12-12T12:39:54.429Z",
       "commentId": 7651544344,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 29035872,
+      "failureKind": "jury-rejection"
     },
     {
       "id": "pr-337-49c41b96dbe6-c6723e357a28",
@@ -1317,7 +1383,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48968145781",
       "updatedAt": "2026-12-12T11:52:28.823Z",
       "commentId": 7650875932,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 128606297,
+      "failureKind": "jury-rejection"
     },
     {
       "id": "pr-448-622d51dcde20-2dfa697eaf00",
@@ -1357,7 +1425,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48968042051",
       "updatedAt": "2026-12-12T11:36:55.568Z",
       "commentId": 7650638632,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 129853901,
+      "failureKind": "jury-rejection"
     },
     {
       "id": "pr-337-9a8d2b603f9f-8362f137ce70",
@@ -1397,7 +1467,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48963993952",
       "updatedAt": "2026-12-12T10:49:58.002Z",
       "commentId": 7650043671,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 128606297,
+      "failureKind": "jury-rejection"
     },
     {
       "id": "pr-420-374a688af97c-827976832dc5",
@@ -1451,7 +1523,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48956260964",
       "updatedAt": "2026-12-12T09:31:21.259Z",
       "commentId": 7648920157,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 348353396
     },
     {
       "id": "pr-379-83f6e058179c-e2231a11e6d6",
@@ -1472,7 +1545,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48942530844",
       "updatedAt": "2026-12-12T07:02:41.157Z",
       "commentId": 7646143438,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 230918783,
+      "failureKind": "checker-limit"
     },
     {
       "id": "pr-375-68f72a3e0f13-c5184bf7b339",
@@ -1512,7 +1587,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48938509754",
       "updatedAt": "2026-12-12T06:13:38.434Z",
       "commentId": 7645817810,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 3635673,
+      "failureKind": "jury-rejection"
     },
     {
       "id": "pr-361-f639ecc5233a-343bf5f76718",
@@ -1552,7 +1629,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48923348362",
       "updatedAt": "2026-12-12T03:37:55.042Z",
       "commentId": 7643292604,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 38875306,
+      "failureKind": "jury-rejection"
     },
     {
       "id": "pr-359-b1f0063a3362-4c53a69fcfd1",
@@ -1592,7 +1671,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48923348362",
       "updatedAt": "2026-12-12T03:34:01.876Z",
       "commentId": 7643075916,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 108569986,
+      "failureKind": "jury-rejection"
     },
     {
       "id": "pr-352-3bd31688ec0b-a4c1e2eb1751",
@@ -1632,7 +1713,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48913925457",
       "updatedAt": "2026-12-12T01:54:25.070Z",
       "commentId": 7641411667,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 118620538,
+      "failureKind": "jury-rejection"
     },
     {
       "id": "pr-335-a50d49c028ae-87202b2955b2",
@@ -1672,7 +1755,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48885455527",
       "updatedAt": "2026-12-11T22:20:52.294Z",
       "commentId": 7636354620,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 102610626,
+      "failureKind": "jury-rejection"
     },
     {
       "id": "pr-334-aa0564cd43fb-b37bd090f986",
@@ -1695,7 +1780,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48884816897",
       "updatedAt": "2026-12-11T22:11:47.322Z",
       "commentId": 7636250111,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 51854404
     },
     {
       "id": "pr-333-84357772ab2e-49dc8d224e4c",
@@ -1735,7 +1821,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48879613397",
       "updatedAt": "2026-12-11T21:39:23.684Z",
       "commentId": 7635516597,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 99118244,
+      "failureKind": "jury-rejection"
     },
     {
       "id": "pr-331-723cb189cbb6-77d1130ad311",
@@ -1775,7 +1863,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48870180758",
       "updatedAt": "2026-12-11T20:55:34.254Z",
       "commentId": 7633918747,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 161232840,
+      "failureKind": "jury-rejection"
     },
     {
       "id": "pr-325-15ee59ad0769-efb366c6520c",
@@ -1831,7 +1921,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48825986336",
       "updatedAt": "2026-12-11T16:44:38.049Z",
       "commentId": 7627285232,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 69322289
     },
     {
       "id": "pr-324-0d0f45aa5edf-633effef0ba6",
@@ -1871,7 +1962,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48812237347",
       "updatedAt": "2026-12-11T15:30:56.621Z",
       "commentId": 7625095519,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 159237910,
+      "failureKind": "jury-rejection"
     },
     {
       "id": "pr-322-289ff57480b6-1bf338c658d3",
@@ -1925,7 +2018,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48794536112",
       "updatedAt": "2026-12-11T13:53:13.623Z",
       "commentId": 7622327420,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 2372232
     },
     {
       "id": "pr-319-f5560f761c27-f205732f9264",
@@ -1981,7 +2075,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48767133182",
       "updatedAt": "2026-12-11T11:17:12.684Z",
       "commentId": 7618081376,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 156547735
     },
     {
       "id": "pr-320-ea87ae123aa5-9c059d2aa4d9",
@@ -2035,7 +2130,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48767133182",
       "updatedAt": "2026-12-11T11:06:34.945Z",
       "commentId": 7617987977,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 10135872
     },
     {
       "id": "pr-312-f4a1429bf92b-4252dac47ce7",
@@ -2089,7 +2185,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48712278819",
       "updatedAt": "2026-12-11T04:31:52.155Z",
       "commentId": 7609679924,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 69322289
     },
     {
       "id": "pr-311-bac31e49299d-35d459904eef",
@@ -2143,7 +2240,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48711068204",
       "updatedAt": "2026-12-11T04:19:46.957Z",
       "commentId": 7609505140,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 69322289
     },
     {
       "id": "pr-310-36733bc7a77c-5a0ffa64d9dc",
@@ -2197,7 +2295,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48707433788",
       "updatedAt": "2026-12-11T03:50:38.418Z",
       "commentId": 7608950970,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 69322289
     },
     {
       "id": "pr-309-b25774a0578c-b5cc1a3cd166",
@@ -2251,7 +2350,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48705371592",
       "updatedAt": "2026-12-11T03:34:32.458Z",
       "commentId": 7608655710,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 10135872
     },
     {
       "id": "pr-305-ba4c97e55745-7a6be3a49717",
@@ -2305,7 +2405,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48691862517",
       "updatedAt": "2026-12-11T01:51:34.938Z",
       "commentId": 7606723886,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 10135872
     },
     {
       "id": "pr-300-00795af13000-8d4e0e00b190",
@@ -2359,7 +2460,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48667573094",
       "updatedAt": "2026-12-10T23:14:29.403Z",
       "commentId": 7603337132,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 10135872
     },
     {
       "id": "pr-297-cf0d3b4cb448-288788d34753",
@@ -2413,7 +2515,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48649375545",
       "updatedAt": "2026-12-10T21:38:44.440Z",
       "commentId": 7600691920,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 69322289
     },
     {
       "id": "pr-293-21f64c05309b-3a4ac883c100",
@@ -2467,7 +2570,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48623087195",
       "updatedAt": "2026-12-10T19:22:11.796Z",
       "commentId": 7597116919,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 10135872
     },
     {
       "id": "pr-292-749850410d03-e7abd0bff4fc",
@@ -2521,7 +2625,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48615184754",
       "updatedAt": "2026-12-10T18:32:15.260Z",
       "commentId": 7596049207,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 69322289
     },
     {
       "id": "pr-291-96d07043921c-85881f52f3cb",
@@ -2575,7 +2680,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48605793827",
       "updatedAt": "2026-12-10T17:55:57.302Z",
       "commentId": 7594726540,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 10135872
     },
     {
       "id": "pr-288-e5256dafc7e2-18852672e4a7",
@@ -2629,7 +2735,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48598812924",
       "updatedAt": "2026-12-10T17:26:20.348Z",
       "commentId": 7593628279,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 69322289
     },
     {
       "id": "pr-285-5ffa340f732e-b83df4ab1599",
@@ -2683,7 +2790,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48589019391",
       "updatedAt": "2026-12-10T16:55:25.497Z",
       "commentId": 7592897465,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 69322289
     },
     {
       "id": "pr-283-df87635d275b-8f6080777539",
@@ -2737,7 +2845,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48589019391",
       "updatedAt": "2026-12-10T16:44:53.113Z",
       "commentId": 7592284790,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 98682539
     },
     {
       "id": "pr-284-12953638cba0-03cc3d4053d6",
@@ -2791,7 +2900,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48589019391",
       "updatedAt": "2026-12-10T16:33:50.088Z",
       "commentId": 7592277137,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 28695548
     },
     {
       "id": "pr-239-5fc8f64e7cbb-1e9154fa2ff9",
@@ -2845,7 +2955,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48571237758",
       "updatedAt": "2026-12-10T15:13:04.624Z",
       "commentId": 7589749082,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 98682539
     },
     {
       "id": "pr-282-9f93f15378cc-3fd6b24515af",
@@ -2899,7 +3010,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48570486534",
       "updatedAt": "2026-12-10T14:50:50.564Z",
       "commentId": 7589623466,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 28695548
     },
     {
       "id": "pr-273-104a24fed854-aa94412e1517",
@@ -2939,7 +3051,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48543040386",
       "updatedAt": "2026-12-10T12:23:30.140Z",
       "commentId": 7585520315,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 131746660,
+      "failureKind": "jury-rejection"
     },
     {
       "id": "pr-278-19e8a9e68053-88bcad875991",
@@ -2993,7 +3107,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48540373346",
       "updatedAt": "2026-12-10T12:09:19.864Z",
       "commentId": 7585132187,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 12829212
     },
     {
       "id": "pr-277-0a35df9edf1a-11949ded31ca",
@@ -3047,7 +3162,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48537076357",
       "updatedAt": "2026-12-10T11:49:48.472Z",
       "commentId": 7584651920,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 12829212
     },
     {
       "id": "pr-266-298fa5531919-b2aff09d0ef0",
@@ -3101,7 +3217,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48512552566",
       "updatedAt": "2026-12-10T09:26:16.816Z",
       "commentId": 7581090909,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 94739453
     },
     {
       "id": "pr-264-5374cadacc13-618473f5e909",
@@ -3125,7 +3242,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48507471124",
       "updatedAt": "2026-12-10T08:48:38.058Z",
       "commentId": 7580360409,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 94739453,
+      "failureKind": "state"
     },
     {
       "id": "pr-263-605544be2a01-3d98745ef6c9",
@@ -3165,7 +3284,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48504537911",
       "updatedAt": "2026-12-10T08:37:24.774Z",
       "commentId": 7579933104,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 94739453,
+      "failureKind": "jury-rejection"
     },
     {
       "id": "pr-259-224a25c44542-0bb78c42ade9",
@@ -3219,7 +3340,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48493619164",
       "updatedAt": "2026-12-10T07:24:06.324Z",
       "commentId": 7578304982,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 10135872
     },
     {
       "id": "pr-257-65234d5483b7-118b0f3e8923",
@@ -3273,7 +3395,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48486930330",
       "updatedAt": "2026-12-10T06:37:15.573Z",
       "commentId": 7577302416,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 94739453
     },
     {
       "id": "pr-252-ee00263eb69d-176aff5ad0fb",
@@ -3327,7 +3450,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48472676202",
       "updatedAt": "2026-12-10T04:43:29.681Z",
       "commentId": 7575097233,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 69322289
     },
     {
       "id": "pr-251-c58990dc610c-21d02cde8f74",
@@ -3381,7 +3505,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48471321430",
       "updatedAt": "2026-12-10T04:31:18.076Z",
       "commentId": 7574652875,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 69322289
     },
     {
       "id": "pr-250-a201b6e33ebf-0631acbf449e",
@@ -3435,7 +3560,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48459920981",
       "updatedAt": "2026-12-10T03:14:06.643Z",
       "commentId": 7573469620,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 69322289
     },
     {
       "id": "pr-249-8438c6c9f06e-772fc097637d",
@@ -3489,7 +3615,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48459920981",
       "updatedAt": "2026-12-10T03:03:38.918Z",
       "commentId": 7573277368,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 69322289
     },
     {
       "id": "pr-247-ee0ddaeea984-98076e54ab0b",
@@ -3543,7 +3670,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48449156601",
       "updatedAt": "2026-12-10T02:02:55.783Z",
       "commentId": 7572011900,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 69322289
     },
     {
       "id": "pr-246-6d7bc4cfbce6-141d2792a1cf",
@@ -3597,7 +3725,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48449156601",
       "updatedAt": "2026-12-10T01:53:01.380Z",
       "commentId": 7571888269,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 94739453
     },
     {
       "id": "pr-245-6f764a7bd057-fa6ea0b28edc",
@@ -3651,7 +3780,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48449156601",
       "updatedAt": "2026-12-10T01:42:43.187Z",
       "commentId": 7571778338,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 69322289
     },
     {
       "id": "pr-244-658784fda6f2-9cd7711bc5b2",
@@ -3705,7 +3835,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48447191171",
       "updatedAt": "2026-12-10T01:30:49.019Z",
       "commentId": 7571513727,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 69322289
     },
     {
       "id": "pr-242-144ac7beade3-4ee1769975c0",
@@ -3759,7 +3890,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48439365223",
       "updatedAt": "2026-12-10T00:35:43.613Z",
       "commentId": 7570442764,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 69322289
     },
     {
       "id": "pr-241-8612c0c0e8da-dd15cac5e400",
@@ -3813,7 +3945,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48437211307",
       "updatedAt": "2026-12-10T00:21:26.616Z",
       "commentId": 7570153449,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 69322289
     },
     {
       "id": "pr-235-9966fa432fb4-0e132241f1c8",
@@ -3861,7 +3994,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48428580817",
       "updatedAt": "2026-12-09T23:35:34.452Z",
       "commentId": 7569026612,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 98682539
     },
     {
       "id": "pr-225-e655a62c9992-d36e11369c04",
@@ -3915,7 +4049,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48416333804",
       "updatedAt": "2026-12-09T22:17:36.255Z",
       "commentId": 7567320033,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 98682539
     },
     {
       "id": "pr-234-bc442ef7e499-907563f56389",
@@ -3969,7 +4104,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48408011616",
       "updatedAt": "2026-12-09T21:31:18.775Z",
       "commentId": 7566194845,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 98682539
     },
     {
       "id": "pr-231-3f514b2acad8-e8da1cbb85a0",
@@ -3990,7 +4126,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48398326662",
       "updatedAt": "2026-12-09T20:53:01.844Z",
       "commentId": 7564845056,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 10135872,
+      "failureKind": "state"
     },
     {
       "id": "pr-228-87fccf559daf-49492d04516f",
@@ -4044,7 +4182,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48398326662",
       "updatedAt": "2026-12-09T20:52:08.552Z",
       "commentId": 7564889990,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 98682539
     },
     {
       "id": "pr-229-3be5e034893f-5e89cbbf74fd",
@@ -4098,7 +4237,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48398326662",
       "updatedAt": "2026-12-09T20:41:50.781Z",
       "commentId": 7564825076,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 98682539
     },
     {
       "id": "pr-228-8e968af61f57-21b58325cd77",
@@ -4119,7 +4259,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48396089501",
       "updatedAt": "2026-12-09T20:20:06.491Z",
       "commentId": 7564508833,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 98682539,
+      "failureKind": "proof-invalid"
     },
     {
       "id": "pr-226-1cfb22e66e1a-c2708f69a51a",
@@ -4173,7 +4315,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48393507100",
       "updatedAt": "2026-12-09T20:17:43.755Z",
       "commentId": 7564138991,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 94739453
     },
     {
       "id": "pr-224-b755a6cad5df-03fdbafb1905",
@@ -4227,7 +4370,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48384717372",
       "updatedAt": "2026-12-09T19:31:23.857Z",
       "commentId": 7562969240,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 98682539
     },
     {
       "id": "pr-221-80ba45179759-af414fa10497",
@@ -4281,7 +4425,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48374545804",
       "updatedAt": "2026-12-09T18:42:26.365Z",
       "commentId": 7561623307,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 94739453
     },
     {
       "id": "pr-220-2682dc6ea111-a0afa35dfdc5",
@@ -4335,7 +4480,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48371317527",
       "updatedAt": "2026-12-09T18:26:31.821Z",
       "commentId": 7561195963,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 94739453
     },
     {
       "id": "pr-219-3d2781a20643-8c345de32925",
@@ -4389,7 +4535,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48357435121",
       "updatedAt": "2026-12-09T17:17:35.353Z",
       "commentId": 7559326114,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 94739453
     },
     {
       "id": "pr-217-b608e8d667b6-4e49e00a6e46",
@@ -4443,7 +4590,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48343633677",
       "updatedAt": "2026-12-09T16:24:11.028Z",
       "commentId": 7557578538,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 7331668
     },
     {
       "id": "pr-216-a192a5ab7f56-3629b8193844",
@@ -4497,7 +4645,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48343633677",
       "updatedAt": "2026-12-09T16:13:20.168Z",
       "commentId": 7557255669,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 94739453
     },
     {
       "id": "pr-215-ba57ec23f451-dd0b926c9374",
@@ -4553,7 +4702,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48339140091",
       "updatedAt": "2026-12-09T15:54:49.714Z",
       "commentId": 7556545633,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 154682193
     },
     {
       "id": "pr-214-e3d8e8c4a592-d7d666e9e86c",
@@ -4607,7 +4757,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48332024767",
       "updatedAt": "2026-12-09T15:40:13.253Z",
       "commentId": 7555938440,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 94739453
     },
     {
       "id": "pr-213-e4bc2ee7c3fe-f7ed4f0a1294",
@@ -4661,7 +4812,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48332024767",
       "updatedAt": "2026-12-09T15:30:13.138Z",
       "commentId": 7555698048,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 7331668
     },
     {
       "id": "pr-212-8768c031be3f-c2c297309178",
@@ -4724,7 +4876,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48332024767",
       "updatedAt": "2026-12-09T15:19:53.214Z",
       "commentId": 7555448756,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 3635673
     },
     {
       "id": "pr-210-09d9d0c075aa-0aed13c6b3b5",
@@ -4781,7 +4934,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48326447465",
       "updatedAt": "2026-12-09T14:59:34.447Z",
       "commentId": 7554712197,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 28695548
     },
     {
       "id": "pr-191-1b759077e7ad-c2f4fb079954",
@@ -4835,7 +4989,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48326447465",
       "updatedAt": "2026-12-09T14:49:35.183Z",
       "commentId": 7554582543,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 7331668
     },
     {
       "id": "pr-204-b3b2fe230239-8874e82391f8",
@@ -4889,7 +5044,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48304820490",
       "updatedAt": "2026-12-09T12:56:28.599Z",
       "commentId": 7551412569,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 94739453
     },
     {
       "id": "pr-201-a37d64959999-6cea7f899192",
@@ -4945,7 +5101,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48299327000",
       "updatedAt": "2026-12-09T12:32:03.979Z",
       "commentId": 7550610772,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 10135872
     },
     {
       "id": "pr-188-535ffa5efc90-c6d3bde9012c",
@@ -5002,7 +5159,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48265361738",
       "updatedAt": "2026-12-09T09:06:13.846Z",
       "commentId": 7545691957,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 1659870
     },
     {
       "id": "pr-186-77c45eb2ce28-6e008732a97b",
@@ -5060,7 +5218,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48259386947",
       "updatedAt": "2026-12-09T08:27:43.424Z",
       "commentId": 7544831766,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 10135872
     },
     {
       "id": "pr-184-0c4f1a7f9dee-6366f5df8704",
@@ -5118,7 +5277,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48257193485",
       "updatedAt": "2026-12-09T08:13:03.801Z",
       "commentId": 7544512964,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 190029998
     },
     {
       "id": "pr-183-ac18cdb733a1-d0bba64e9096",
@@ -5172,7 +5332,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48247102504",
       "updatedAt": "2026-12-09T07:02:20.343Z",
       "commentId": 7542973236,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 7331668
     },
     {
       "id": "pr-177-3ed3584d9c06-85283002fb3f",
@@ -5232,7 +5393,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48232492505",
       "updatedAt": "2026-12-09T05:15:37.008Z",
       "commentId": 7540874979,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 10135872
     },
     {
       "id": "pr-181-6b98338fd0fc-686dab8f6907",
@@ -5286,7 +5448,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48231400475",
       "updatedAt": "2026-12-09T05:01:09.780Z",
       "commentId": 7540720141,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 7331668
     },
     {
       "id": "pr-180-6af42ceb4e1e-e551b2e3ecf2",
@@ -5326,7 +5489,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48229461234",
       "updatedAt": "2026-12-09T04:43:43.103Z",
       "commentId": 7540449809,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 7331668,
+      "failureKind": "jury-rejection"
     },
     {
       "id": "pr-179-83799f40a38e-bf9233ada5b9",
@@ -5380,7 +5545,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48223089489",
       "updatedAt": "2026-12-09T03:56:40.831Z",
       "commentId": 7539565224,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 7331668
     },
     {
       "id": "pr-177-959274e0b033-13f6ceeb0ecd",
@@ -5401,7 +5567,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48222894557",
       "updatedAt": "2026-12-09T03:46:38.511Z",
       "commentId": 7539538170,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 10135872,
+      "failureKind": "state"
     },
     {
       "id": "pr-176-55ee89dedd9d-2d63f2922bbf",
@@ -5455,7 +5623,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48220844986",
       "updatedAt": "2026-12-09T03:38:55.064Z",
       "commentId": 7539251268,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 12829212
     },
     {
       "id": "pr-172-0c9e32b66ee3-91852a350b54",
@@ -5509,7 +5678,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48214862100",
       "updatedAt": "2026-12-09T02:58:27.996Z",
       "commentId": 7538409710,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 35945319
     },
     {
       "id": "pr-173-a12fcdbfd927-aca78de8f604",
@@ -5567,7 +5737,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48200111813",
       "updatedAt": "2026-12-09T02:37:52.774Z",
       "commentId": 7538001963,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 10135872
     },
     {
       "id": "pr-171-936c38ce33fa-63882e9516aa",
@@ -5621,7 +5792,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48200111813",
       "updatedAt": "2026-12-09T02:26:51.077Z",
       "commentId": 7537965583,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 7331668
     },
     {
       "id": "pr-169-85acce5769dc-06ec2871a653",
@@ -5675,7 +5847,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48199974336",
       "updatedAt": "2026-12-09T02:16:32.680Z",
       "commentId": 7537515811,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 3635673
     },
     {
       "id": "pr-159-df6fe7bbae06-f6e5102aa293",
@@ -5729,7 +5902,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48199974336",
       "updatedAt": "2026-12-09T02:06:10.306Z",
       "commentId": 7536366436,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 202303974
     },
     {
       "id": "pr-158-f83469a43c28-63a20aac54cc",
@@ -5783,7 +5957,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48188721913",
       "updatedAt": "2026-12-09T01:42:29.241Z",
       "commentId": 7536096996,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 7331668
     },
     {
       "id": "pr-156-caadcff6ed69-dbbeaf2e9e75",
@@ -5840,7 +6015,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48188721913",
       "updatedAt": "2026-12-09T01:32:03.226Z",
       "commentId": 7536383772,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 94622915
     },
     {
       "id": "pr-155-298596a5692c-9ec64e0282d9",
@@ -5894,7 +6070,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48188721913",
       "updatedAt": "2026-12-09T01:22:20.231Z",
       "commentId": 7536264626,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 12829212
     },
     {
       "id": "pr-154-7dff74a25726-ca2b6b0a6991",
@@ -5948,7 +6125,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48188721913",
       "updatedAt": "2026-12-09T01:12:25.649Z",
       "commentId": 7535439515,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 3635673
     },
     {
       "id": "pr-150-1175603b7404-f58f2b04e86c",
@@ -6002,7 +6180,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48188561087",
       "updatedAt": "2026-12-09T01:02:14.067Z",
       "commentId": 7536169968,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 104829390
     },
     {
       "id": "pr-153-1da4ee713d8c-0a6d7bd54f0b",
@@ -6058,7 +6237,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48188561087",
       "updatedAt": "2026-12-09T00:52:15.623Z",
       "commentId": 7535756808,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 94622915
     },
     {
       "id": "pr-152-3f0de3c1a6ea-5794f2b0232f",
@@ -6116,7 +6296,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48188561087",
       "updatedAt": "2026-12-09T00:42:17.413Z",
       "commentId": 7535381950,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 10135872
     },
     {
       "id": "pr-148-0132d21aba79-9a9f08605b40",
@@ -6170,7 +6351,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48188561087",
       "updatedAt": "2026-12-09T00:32:23.933Z",
       "commentId": 7535080021,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 103346279
     },
     {
       "id": "pr-146-da93996efd34-4a74dc56bc5a",
@@ -6227,7 +6409,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48187523755",
       "updatedAt": "2026-12-09T00:21:42.077Z",
       "commentId": 7534826589,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 94622915
     },
     {
       "id": "pr-142-d660626c6e91-bb4f8daf2986",
@@ -6281,7 +6464,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48187523755",
       "updatedAt": "2026-12-09T00:11:34.437Z",
       "commentId": 7534848476,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 7331668
     },
     {
       "id": "pr-126-e34e5e5598d2-ee8946a008fc",
@@ -6335,7 +6519,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48187523755",
       "updatedAt": "2026-12-09T00:01:30.856Z",
       "commentId": 7534906823,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 28695548
     },
     {
       "id": "pr-139-7dfa96fc5c3c-d7e248347f67",
@@ -6391,7 +6576,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48187523755",
       "updatedAt": "2026-12-08T23:51:20.592Z",
       "commentId": 7534694413,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 3635673
     },
     {
       "id": "pr-139-7dfa96fc5c3c-5e9df353a733",
@@ -6412,7 +6598,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48185594970",
       "updatedAt": "2026-12-08T23:23:57.765Z",
       "commentId": 7534443811,
-      "needsResume": true
+      "needsResume": true,
+      "githubAuthorId": 3635673
     },
     {
       "id": "pr-142-d660626c6e91-121c5164367b",
@@ -6435,7 +6622,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48185493800",
       "updatedAt": "2026-12-08T23:22:33.734Z",
       "commentId": 7534430559,
-      "needsResume": true
+      "needsResume": true,
+      "githubAuthorId": 7331668
     },
     {
       "id": "pr-137-4e8f92818e61-f8f4b29fad76",
@@ -6492,7 +6680,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48178760288",
       "updatedAt": "2026-12-08T22:51:20.251Z",
       "commentId": 7533541101,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 94622915
     },
     {
       "id": "pr-136-583fab211b88-23edb72a08f9",
@@ -6546,7 +6735,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48176892461",
       "updatedAt": "2026-12-08T22:39:23.909Z",
       "commentId": 7533299123,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 3635673
     },
     {
       "id": "pr-133-a41a162c5d35-6a2673f52490",
@@ -6600,7 +6790,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48169926359",
       "updatedAt": "2026-12-08T22:01:49.880Z",
       "commentId": 7532386935,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 3635673
     },
     {
       "id": "pr-132-cc454eea649f-c172b31422ab",
@@ -6654,7 +6845,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48167182394",
       "updatedAt": "2026-12-08T21:47:41.000Z",
       "commentId": 7532021072,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 7331668
     },
     {
       "id": "pr-131-07b996c936e3-91b61bb1408e",
@@ -6708,7 +6900,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48156055875",
       "updatedAt": "2026-12-08T20:48:20.741Z",
       "commentId": 7530526729,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 3635673
     },
     {
       "id": "pr-129-2f5b6ba7a6ce-e99f4d191feb",
@@ -6762,7 +6955,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48142844274",
       "updatedAt": "2026-12-08T20:01:03.267Z",
       "commentId": 7529050065,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 12829212
     },
     {
       "id": "pr-127-3266f1c42b3e-b8f8475bb063",
@@ -6822,7 +7016,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48142844274",
       "updatedAt": "2026-12-08T19:51:15.527Z",
       "commentId": 7528684730,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 19797927
     },
     {
       "id": "pr-128-befba22f198f-75df3fdbebab",
@@ -6878,7 +7073,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48142844274",
       "updatedAt": "2026-12-08T19:41:27.299Z",
       "commentId": 7528678904,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 3635673
     },
     {
       "id": "pr-124-3928b3925869-eded111bcc39",
@@ -6938,7 +7134,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48136695226",
       "updatedAt": "2026-12-08T19:09:54.516Z",
       "commentId": 7527761238,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 4104509
     },
     {
       "id": "pr-122-a6c9047611f3-e12aa8d926c5",
@@ -6992,7 +7189,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48130423740",
       "updatedAt": "2026-12-08T18:38:46.721Z",
       "commentId": 7526829824,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 3635673
     },
     {
       "id": "pr-120-3da869ca58e9-a394afbb5a88",
@@ -7049,7 +7247,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48122787189",
       "updatedAt": "2026-12-08T18:09:11.704Z",
       "commentId": 7526001471,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 10135872
     },
     {
       "id": "pr-116-cb17ae1df5e3-8bf392704323",
@@ -7103,7 +7302,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48122787189",
       "updatedAt": "2026-12-08T17:59:18.123Z",
       "commentId": 7524893091,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 3635673
     },
     {
       "id": "pr-116-cb17ae1df5e3-ea3af4da37b2",
@@ -7124,7 +7324,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48119098782",
       "updatedAt": "2026-12-08T17:36:10.064Z",
       "commentId": 7525328044,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 3635673,
+      "failureKind": "proof-invalid"
     },
     {
       "id": "pr-115-d01702f6db25-161aa55c2c92",
@@ -7178,7 +7380,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48109049812",
       "updatedAt": "2026-12-08T17:00:42.545Z",
       "commentId": 7523987365,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 10135872
     },
     {
       "id": "pr-113-415278118393-4a3b53ef5a64",
@@ -7232,7 +7435,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48109049812",
       "updatedAt": "2026-12-08T16:51:15.804Z",
       "commentId": 7523869470,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 4104509
     },
     {
       "id": "pr-111-c3071716d3a7-dcf63d22075b",
@@ -7286,7 +7490,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48095050146",
       "updatedAt": "2026-12-08T15:44:19.481Z",
       "commentId": 7521945640,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 10135872
     },
     {
       "id": "pr-109-4ea5db0a7eb1-da514987e5f9",
@@ -7340,7 +7545,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48089525992",
       "updatedAt": "2026-12-08T15:17:44.576Z",
       "commentId": 7521176580,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 3635673
     },
     {
       "id": "pr-106-1ecb845eba1f-48c1194462fc",
@@ -7394,7 +7600,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48084622933",
       "updatedAt": "2026-12-08T14:52:49.546Z",
       "commentId": 7520491521,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 119801602
     },
     {
       "id": "pr-105-6eb1b041ce2e-67a8bc110087",
@@ -7448,7 +7655,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48077936016",
       "updatedAt": "2026-12-08T14:18:50.525Z",
       "commentId": 7519540719,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 6733760
     },
     {
       "id": "pr-104-5855076f6ff5-9365a4af85bc",
@@ -7504,7 +7712,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48071859003",
       "updatedAt": "2026-12-08T13:46:19.775Z",
       "commentId": 7518655305,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 15322348
     },
     {
       "id": "pr-100-54ffcea1d47a-73c8caa6bb1e",
@@ -7558,7 +7767,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48056260760",
       "updatedAt": "2026-12-08T12:16:33.074Z",
       "commentId": 7516366726,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 15322348
     },
     {
       "id": "pr-97-67b2c834c891-651997643af5",
@@ -7614,7 +7824,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48027610012",
       "updatedAt": "2026-12-08T09:26:22.149Z",
       "commentId": 7512074132,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 15322348
     },
     {
       "id": "pr-96-5844bacef387-bf92d8dff86d",
@@ -7668,7 +7879,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48021846822",
       "updatedAt": "2026-12-08T08:50:34.726Z",
       "commentId": 7511216822,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 12829212
     },
     {
       "id": "pr-95-9574ab27c215-51ed76db6f00",
@@ -7722,7 +7934,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48015652144",
       "updatedAt": "2026-12-08T08:11:52.872Z",
       "commentId": 7510301907,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 12829212
     },
     {
       "id": "pr-92-902ebc859dc3-7d8b8d167dca",
@@ -7781,7 +7994,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47997715969",
       "updatedAt": "2026-12-08T06:10:30.430Z",
       "commentId": 7507527093,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 158376188
     },
     {
       "id": "pr-31-a81d9c841969-2a0b8e952151",
@@ -7802,7 +8016,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47972318703",
       "updatedAt": "2026-12-08T02:39:25.496Z",
       "commentId": 7503716296,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 15780058,
+      "failureKind": "state"
     },
     {
       "id": "pr-89-d61df5fb5d76-0df8761f716a",
@@ -7858,7 +8074,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47948630767",
       "updatedAt": "2026-12-08T00:03:56.620Z",
       "commentId": 7499986113,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 62331241
     },
     {
       "id": "pr-88-dc563ae3da18-93f180856c6c",
@@ -7914,7 +8131,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47942671013",
       "updatedAt": "2026-12-07T23:26:33.000Z",
       "commentId": 7499203928,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 62331241
     },
     {
       "id": "pr-87-aa14ce67c21a-a237bfc5de49",
@@ -7968,7 +8186,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47924531178",
       "updatedAt": "2026-12-07T22:16:20.424Z",
       "commentId": 7497602399,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 12829212
     },
     {
       "id": "pr-85-3726627c18cb-2fc27f58e8d8",
@@ -7989,7 +8208,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47905222745",
       "updatedAt": "2026-12-07T22:02:39.417Z",
       "commentId": 7497113479,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 19184636,
+      "failureKind": "state"
     },
     {
       "id": "pr-84-f2d122f6f041-6f3571e3835e",
@@ -8043,7 +8264,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47905222745",
       "updatedAt": "2026-12-07T22:01:52.029Z",
       "commentId": 7496987415,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 12829212
     },
     {
       "id": "pr-83-e45a415db9a2-1d0cf9ab18d2",
@@ -8097,7 +8319,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47905122086",
       "updatedAt": "2026-12-07T21:49:10.898Z",
       "commentId": 7496851507,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 69421356
     },
     {
       "id": "pr-81-c44b0c23d0c7-6160678153f9",
@@ -8151,7 +8374,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47905122086",
       "updatedAt": "2026-12-07T21:39:41.178Z",
       "commentId": 7496279217,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 12829212
     },
     {
       "id": "pr-80-d441ff634628-1a07f8512093",
@@ -8205,7 +8429,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47905122086",
       "updatedAt": "2026-12-07T21:30:18.590Z",
       "commentId": 7494729986,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 62331241
     },
     {
       "id": "pr-79-3ce6fe399087-36d4406d00fb",
@@ -8259,7 +8484,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47905122086",
       "updatedAt": "2026-12-07T21:21:07.500Z",
       "commentId": 7494546592,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 62331241
     },
     {
       "id": "pr-77-b6fa04d1cd20-3ab73185774b",
@@ -8313,7 +8539,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47904717485",
       "updatedAt": "2026-12-07T21:11:12.542Z",
       "commentId": 7494420929,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 12829212
     },
     {
       "id": "pr-75-f0c1f5c91f6d-a91be8ad12af",
@@ -8367,7 +8594,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47904717485",
       "updatedAt": "2026-12-07T21:01:57.154Z",
       "commentId": 7494304388,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 69421356
     },
     {
       "id": "pr-74-2139924f3dfd-920d85ebb6f2",
@@ -8421,7 +8649,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47904717485",
       "updatedAt": "2026-12-07T20:52:38.588Z",
       "commentId": 7494270025,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 69421356
     },
     {
       "id": "pr-73-f3f769dc2525-6456dae1e756",
@@ -8475,7 +8704,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47904717485",
       "updatedAt": "2026-12-07T20:43:14.411Z",
       "commentId": 7494237424,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 69421356
     },
     {
       "id": "pr-72-99c8a3e94a0a-4bc197488245",
@@ -8529,7 +8759,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47904687909",
       "updatedAt": "2026-12-07T20:33:10.462Z",
       "commentId": 7494200818,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 69421356
     },
     {
       "id": "pr-71-ba79be92e7d3-26e9f925149f",
@@ -8583,7 +8814,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47904687909",
       "updatedAt": "2026-12-07T20:23:36.090Z",
       "commentId": 7494099857,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 69421356
     },
     {
       "id": "pr-70-7c95fd2e534f-bd32ea76d512",
@@ -8639,7 +8871,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47904687909",
       "updatedAt": "2026-12-07T20:13:59.526Z",
       "commentId": 7494226201,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 62331241
     },
     {
       "id": "pr-69-849c5248db9c-9e86fab85cbf",
@@ -8693,7 +8926,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47904687909",
       "updatedAt": "2026-12-07T20:04:15.188Z",
       "commentId": 7494099782,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 62331241
     },
     {
       "id": "pr-68-9915e2668c0e-f4fbe99b1242",
@@ -8751,7 +8985,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47898070292",
       "updatedAt": "2026-12-07T19:22:44.378Z",
       "commentId": 7493049558,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 12829212
     },
     {
       "id": "pr-67-e1ff85295fa9-60e968d82b91",
@@ -8805,7 +9040,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47896135991",
       "updatedAt": "2026-12-07T19:04:39.732Z",
       "commentId": 7492784684,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 103346279
     },
     {
       "id": "pr-65-8f55c5a45f3a-46488cb72b65",
@@ -8862,7 +9098,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47884923898",
       "updatedAt": "2026-12-07T18:08:14.012Z",
       "commentId": 7491180029,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 62331241
     },
     {
       "id": "pr-63-6fb6013d5bef-c7d016ce2378",
@@ -8916,7 +9153,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47859107136",
       "updatedAt": "2026-12-07T16:01:13.482Z",
       "commentId": 7487618729,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 4104509
     },
     {
       "id": "pr-60-8ffe0ae79b4b-0725a4a86533",
@@ -8970,7 +9208,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47856712199",
       "updatedAt": "2026-12-07T15:47:29.574Z",
       "commentId": 7486876760,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 4104509
     },
     {
       "id": "pr-59-9fe0a14c4964-c1482d7668fa",
@@ -9024,7 +9263,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47851188193",
       "updatedAt": "2026-12-07T15:22:36.099Z",
       "commentId": 7486430294,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 4104509
     },
     {
       "id": "pr-58-79ffe1e2dd61-0550badd5a27",
@@ -9080,7 +9320,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47847928713",
       "updatedAt": "2026-12-07T15:05:55.346Z",
       "commentId": 7485920227,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 15322348
     },
     {
       "id": "pr-57-ad5deab98efa-09c620c44872",
@@ -9134,7 +9375,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47838014856",
       "updatedAt": "2026-12-07T14:17:49.498Z",
       "commentId": 7484537209,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 19797927
     },
     {
       "id": "pr-56-7e93af51045f-78d5c97b704c",
@@ -9188,7 +9430,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47831044671",
       "updatedAt": "2026-12-07T13:40:19.870Z",
       "commentId": 7483543762,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 209327941
     },
     {
       "id": "pr-54-53c833c4916e-02ec803a7374",
@@ -9242,7 +9485,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47825788270",
       "updatedAt": "2026-12-07T13:10:17.551Z",
       "commentId": 7482790224,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 134304839
     },
     {
       "id": "pr-52-2d78a3a458e5-7c8f13360abd",
@@ -9296,7 +9540,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47816332872",
       "updatedAt": "2026-12-07T12:15:22.279Z",
       "commentId": 7481432179,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 208847254
     },
     {
       "id": "pr-51-e665e5bf0af7-4f72ec1cc90c",
@@ -9350,7 +9595,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47805014521",
       "updatedAt": "2026-12-07T11:06:17.258Z",
       "commentId": 7479790691,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 131749540
     },
     {
       "id": "pr-50-861beb2b6795-093ab452fc2c",
@@ -9404,7 +9650,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47797388359",
       "updatedAt": "2026-12-07T10:26:35.339Z",
       "commentId": 7478676733,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 208847254
     },
     {
       "id": "pr-36-dc2732c808be-f7e5c3d7c225",
@@ -9458,7 +9705,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47796925020",
       "updatedAt": "2026-12-07T10:17:12.751Z",
       "commentId": 7478609389,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 12829212
     },
     {
       "id": "pr-48-18ddece862df-329258ea58c6",
@@ -9498,7 +9746,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47788133915",
       "updatedAt": "2026-12-07T09:24:30.718Z",
       "commentId": 7477239790,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 94303925,
+      "failureKind": "jury-rejection"
     },
     {
       "id": "pr-47-b3482a912bfb-33c5e64089c9",
@@ -9552,7 +9802,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47771804382",
       "updatedAt": "2026-12-07T07:37:42.733Z",
       "commentId": 7474981684,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 1659870
     },
     {
       "id": "pr-43-83bd72e279af-f08d0ba602e8",
@@ -9606,7 +9857,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47764067593",
       "updatedAt": "2026-12-07T06:40:06.854Z",
       "commentId": 7473859766,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 1659870
     },
     {
       "id": "pr-45-17bf8e9d048d-e08e88110263",
@@ -9627,7 +9879,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47763740669",
       "updatedAt": "2026-12-07T06:28:44.850Z",
       "commentId": 7473812396,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 99118244,
+      "failureKind": "proof-invalid"
     },
     {
       "id": "pr-42-dd613a4be5be-781e32c026f2",
@@ -9681,7 +9935,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47756016686",
       "updatedAt": "2026-12-07T05:34:03.883Z",
       "commentId": 7472699051,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 1659870
     },
     {
       "id": "pr-41-8e29c4538e42-1af4bb4279b8",
@@ -9721,7 +9976,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47752618795",
       "updatedAt": "2026-12-07T05:05:56.782Z",
       "commentId": 7472214934,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 103346279,
+      "failureKind": "jury-rejection"
     },
     {
       "id": "pr-40-0f327701eb7f-c953802fb328",
@@ -9761,7 +10018,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47751758691",
       "updatedAt": "2026-12-07T04:56:51.810Z",
       "commentId": 7472094257,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 199124733,
+      "failureKind": "jury-rejection"
     },
     {
       "id": "pr-39-c08095d74a6f-3a0a9a90c14d",
@@ -9782,7 +10041,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47749436594",
       "updatedAt": "2026-12-07T04:30:24.276Z",
       "commentId": 7471771669,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 208847254,
+      "failureKind": "proof-invalid"
     },
     {
       "id": "pr-37-374faec22119-542dfad67ada",
@@ -9836,7 +10097,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47748159389",
       "updatedAt": "2026-12-07T04:27:35.450Z",
       "commentId": 7471593238,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 1659870
     },
     {
       "id": "pr-38-378809440de3-74a5da00a74a",
@@ -9876,7 +10138,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47746340444",
       "updatedAt": "2026-12-07T04:10:57.985Z",
       "commentId": 7471339670,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 199124733,
+      "failureKind": "jury-rejection"
     },
     {
       "id": "pr-33-283f74025410-57ef386781ca",
@@ -9897,7 +10161,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47742757783",
       "updatedAt": "2026-12-07T03:32:13.681Z",
       "commentId": 7470836572,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 1659870,
+      "failureKind": "proof-invalid"
     },
     {
       "id": "pr-32-a4da89b1d70d-4fee404aa477",
@@ -9951,7 +10217,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47741076822",
       "updatedAt": "2026-12-07T03:26:36.904Z",
       "commentId": 7470602426,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 1659870
     },
     {
       "id": "pr-31-a81d9c841969-260ce606748b",
@@ -9972,7 +10239,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47734779549",
       "updatedAt": "2026-12-07T02:21:03.838Z",
       "commentId": 7469703795,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 15780058,
+      "failureKind": "proof-invalid"
     },
     {
       "id": "pr-28-04831fa7b860-0cbb00797c2e",
@@ -10026,7 +10295,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47705768318",
       "updatedAt": "2026-12-06T21:56:20.919Z",
       "commentId": 7465517841,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 69421356
     },
     {
       "id": "pr-25-9d43820f80bc-0be345d864cd",
@@ -10080,7 +10350,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47704564042",
       "updatedAt": "2026-12-06T21:46:33.097Z",
       "commentId": 7465338993,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 1659870
     },
     {
       "id": "pr-27-96e7bfd7a19e-8f67a821227f",
@@ -10120,7 +10391,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47702875604",
       "updatedAt": "2026-12-06T21:29:12.192Z",
       "commentId": 7465099452,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 208847254,
+      "failureKind": "jury-rejection"
     },
     {
       "id": "pr-26-69d8d778dc5d-0a66121b330b",
@@ -10162,7 +10435,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47702172694",
       "updatedAt": "2026-12-06T21:19:05.168Z",
       "commentId": 7465002321,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 19184636,
+      "failureKind": "jury-rejection"
     },
     {
       "id": "pr-24-48564459a1c5-6ca08c0813ff",
@@ -10183,7 +10458,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47699802748",
       "updatedAt": "2026-12-06T20:52:35.580Z",
       "commentId": 7464658694,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 208847254,
+      "failureKind": "state"
     },
     {
       "id": "pr-23-4bf3a500618a-54377ced6360",
@@ -10237,7 +10514,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47699151001",
       "updatedAt": "2026-12-06T20:50:57.322Z",
       "commentId": 7464566550,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 1659870
     },
     {
       "id": "pr-22-a1fd4b270e0c-136f70e0e79d",
@@ -10291,7 +10569,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47696179881",
       "updatedAt": "2026-12-06T20:24:24.809Z",
       "commentId": 7464081905,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 19184636
     },
     {
       "id": "pr-21-7e46c1380d21-e4ef0f0c05ce",
@@ -10345,7 +10624,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47695312278",
       "updatedAt": "2026-12-06T20:14:11.761Z",
       "commentId": 7463959247,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 1659870
     },
     {
       "id": "pr-18-ac6ac68033a9-97fc28bd343d",
@@ -10385,7 +10665,9 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47693633276",
       "updatedAt": "2026-12-06T19:57:35.266Z",
       "commentId": 7463497088,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 208847254,
+      "failureKind": "jury-rejection"
     },
     {
       "id": "pr-20-dab23bb79f9b-b3299eb19325",
@@ -10439,7 +10721,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47692200815",
       "updatedAt": "2026-12-06T19:45:09.739Z",
       "commentId": 7463503431,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 180932878
     },
     {
       "id": "pr-17-0f1597ebb616-cbd0e6ad9f8f",
@@ -10493,7 +10776,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47690608550",
       "updatedAt": "2026-12-06T19:29:48.575Z",
       "commentId": 7463259901,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 1659870
     },
     {
       "id": "pr-13-be949f4d4dbb-ba4e65f6d4c6",
@@ -10547,7 +10831,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47683395557",
       "updatedAt": "2026-12-06T18:20:17.662Z",
       "commentId": 7462226331,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 1659870
     },
     {
       "id": "pr-11-58c865436ef1-3d64163d6f1b",
@@ -10601,7 +10886,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47680789632",
       "updatedAt": "2026-12-06T17:53:37.814Z",
       "commentId": 7461844058,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 19184636
     },
     {
       "id": "pr-10-c66594e58621-337102369251",
@@ -10655,7 +10941,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47678336293",
       "updatedAt": "2026-12-06T17:39:59.555Z",
       "commentId": 7461554416,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 19184636
     },
     {
       "id": "pr-7-0ebc471aa553-0e93a51d0ab0",
@@ -10709,7 +10996,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47677382132",
       "updatedAt": "2026-12-06T17:28:04.407Z",
       "commentId": 7461355477,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 69421356
     },
     {
       "id": "pr-8-7dacd419e8b9-7ac7ed5d2fc7",
@@ -10757,7 +11045,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47677302611",
       "updatedAt": "2026-12-06T17:18:26.423Z",
       "commentId": 7461344143,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 62006659
     },
     {
       "id": "pr-5-d54923c964b2-22af64aaabb8",
@@ -10811,7 +11100,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47673242723",
       "updatedAt": "2026-12-06T16:37:54.682Z",
       "commentId": 7460757032,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 19184636
     },
     {
       "id": "pr-1-65a1149e4c54-64868f6f0042",
@@ -10865,7 +11155,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47672142549",
       "updatedAt": "2026-12-06T16:27:15.313Z",
       "commentId": 7460600251,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 2372232
     },
     {
       "id": "pr-1-db1c1324b70c-ab94f0725fa3",
@@ -10888,7 +11179,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47667975028",
       "updatedAt": "2026-12-06T16:14:35.369Z",
       "commentId": 7459997123,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 2372232
     },
     {
       "id": "pr-3-be4ba1b3297f-a0855e42f6b2",
@@ -10942,7 +11234,8 @@
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/47670034287",
       "updatedAt": "2026-12-06T15:59:43.643Z",
       "commentId": 7459948128,
-      "needsResume": false
+      "needsResume": false,
+      "githubAuthorId": 94739453
     }
   ],
   "mode": "live-github-studio",
