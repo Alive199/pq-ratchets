@@ -13,17 +13,19 @@
       "evidenceKind": "research-note",
       "verification": "not-formal",
       "title": "evm-equivalence-v1 on mldsa-nttfw256-packed-evm practically requires term-matching output: ablation of checker OOM/timeout failure modes",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-794-3c525c585fc0-63107fa9ed5e.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/49508932975",
-      "updatedAt": "2026-12-15T09:41:51.092Z",
+      "updatedAt": "2026-12-15T09:41:55.006Z",
       "commentId": 7730200920,
       "githubAuthorId": 153534778,
       "prCreatedAt": "2026-12-15T01:43:26Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T09:41:55.006Z"
     },
     {
       "id": "pr-799-89cb8165a685-7197ca7f824b",
